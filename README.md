@@ -14,15 +14,15 @@ x install vi-mongo
 
 ## Code insight
 
-Total: **16,634** lines of code across **98** files in the top 5 languages.
+Total: **16,883** lines of code across **99** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 15,852 | 548 | 2,358 | 84 |
+| Go | 16,006 | 550 | 2,370 | 84 |
 | Yaml | 611 | 0 | 19 | 10 |
 | Sh | 125 | 6 | 26 | 2 |
+| PowerShell | 95 | 3 | 21 | 2 |
 | Makefile | 45 | 2 | 12 | 1 |
-| Svg | 1 | 0 | 0 | 1 |
 
 ## Source
 
@@ -33,7 +33,7 @@ Total: **16,634** lines of code across **98** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.3.2` (2026-11-12)
-- **Last commit**: 2026-11-12
+- **Last commit**: 2026-12-01
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **16,634** lines of code across **98** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 69 · **Open PRs**: 0 · **Closed issues**: 50 · **Open issues**: 3 · **Commits**: 394
+- **Releases**: 42 · **Merged PRs**: 70 · **Open PRs**: 0 · **Closed issues**: 50 · **Open issues**: 3 · **Commits**: 396
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 0 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-01 | 1 | 0 | 0 | 1 | 2 | 2 |
-| 90d | 2026-09-01 | 2 | 1 | 0 | 1 | 3 | 5 |
-| last180d | 2026-06-03 | 4 | 4 | 0 | 2 | 3 | 14 |
-| 360d | 2025-12-05 | 11 | 17 | 0 | 4 | 3 | 58 |
-| last720d | 2024-12-10 | 22 | 36 | 0 | 37 | 3 | 122 |
+| 30d | 2026-11-01 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 1 | 1 | 0 | 0 | 0 | 4 |
+| 90d | 2026-09-02 | 2 | 2 | 0 | 1 | 3 | 7 |
+| last180d | 2026-06-04 | 4 | 5 | 0 | 2 | 3 | 16 |
+| 360d | 2025-12-06 | 11 | 18 | 0 | 4 | 3 | 60 |
+| last720d | 2024-12-11 | 22 | 37 | 0 | 37 | 3 | 124 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for vi-mongo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:39:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:04:38Z._
