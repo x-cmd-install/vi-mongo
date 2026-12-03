@@ -32,8 +32,8 @@ x install vi-mongo
 
 ## 发布
 
-- **最新版本**: `v0.3.2` (2026-11-12)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v0.3.3` (2026-12-02)
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 7 个
 
 ## 流行度
@@ -42,30 +42,30 @@ x install vi-mongo
 
 ## 累计统计
 
-- **发布数**: 42 · **已合并 PR**: 70 · **开放 PR**: 0 · **已关闭 issue**: 50 · **开放 issue**: 3 · **提交数**: 396
+- **发布数**: 43 · **已合并 PR**: 70 · **开放 PR**: 0 · **已关闭 issue**: 50 · **开放 issue**: 3 · **提交数**: 397
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-02 | 1 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-02 | 2 | 2 | 0 | 1 | 3 | 7 |
-| last180d | 2026-06-04 | 4 | 5 | 0 | 2 | 3 | 16 |
-| 360d | 2025-12-06 | 11 | 18 | 0 | 4 | 3 | 60 |
-| last720d | 2024-12-11 | 22 | 37 | 0 | 37 | 3 | 124 |
+| 30d | 2026-11-03 | 2 | 1 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-04 | 2 | 1 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-04 | 3 | 2 | 0 | 1 | 3 | 8 |
+| last180d | 2026-06-06 | 5 | 5 | 0 | 2 | 3 | 17 |
+| 360d | 2025-12-08 | 12 | 18 | 0 | 4 | 3 | 61 |
+| last720d | 2024-12-13 | 23 | 37 | 0 | 37 | 3 | 125 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [vi-mongo_checksum_sha256.txt](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_checksum_sha256.txt) | 567 B | `other` |
-| [vi-mongo_Darwin_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
-| [vi-mongo_Darwin_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
-| [vi-mongo_Linux_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
-| [vi-mongo_Linux_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
-| [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
+| [vi-mongo_checksum_sha256.txt](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_checksum_sha256.txt) | 567 B | `other` |
+| [vi-mongo_Darwin_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
+| [vi-mongo_Darwin_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
+| [vi-mongo_Linux_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
+| [vi-mongo_Linux_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
+| [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -76,4 +76,4 @@ vi-mongo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T19:04:39Z._
+_数据快照: `data/card/261203.yml` · 2026-12-03T00:27:10Z._

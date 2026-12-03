@@ -32,8 +32,8 @@ Total: **16,883** lines of code across **99** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.3.2` (2026-11-12)
-- **Last commit**: 2026-12-01
+- **Latest**: `v0.3.3` (2026-12-02)
+- **Last commit**: 2026-12-02
 - **Assets in release**: 7
 
 ## Popularity
@@ -42,30 +42,30 @@ Total: **16,883** lines of code across **99** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 42 · **Merged PRs**: 70 · **Open PRs**: 0 · **Closed issues**: 50 · **Open issues**: 3 · **Commits**: 396
+- **Releases**: 43 · **Merged PRs**: 70 · **Open PRs**: 0 · **Closed issues**: 50 · **Open issues**: 3 · **Commits**: 397
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-02 | 1 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-02 | 2 | 2 | 0 | 1 | 3 | 7 |
-| last180d | 2026-06-04 | 4 | 5 | 0 | 2 | 3 | 16 |
-| 360d | 2025-12-06 | 11 | 18 | 0 | 4 | 3 | 60 |
-| last720d | 2024-12-11 | 22 | 37 | 0 | 37 | 3 | 124 |
+| 30d | 2026-11-03 | 2 | 1 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-04 | 2 | 1 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-04 | 3 | 2 | 0 | 1 | 3 | 8 |
+| last180d | 2026-06-06 | 5 | 5 | 0 | 2 | 3 | 17 |
+| 360d | 2025-12-08 | 12 | 18 | 0 | 4 | 3 | 61 |
+| last720d | 2024-12-13 | 23 | 37 | 0 | 37 | 3 | 125 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [vi-mongo_checksum_sha256.txt](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_checksum_sha256.txt) | 567 B | `other` |
-| [vi-mongo_Darwin_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
-| [vi-mongo_Darwin_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
-| [vi-mongo_Linux_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
-| [vi-mongo_Linux_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
-| [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.2/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
+| [vi-mongo_checksum_sha256.txt](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_checksum_sha256.txt) | 567 B | `other` |
+| [vi-mongo_Darwin_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Darwin_arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
+| [vi-mongo_Darwin_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Darwin_x86_64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
+| [vi-mongo_Linux_arm64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_arm64.tar.gz) | 5.4 MiB | `native/linux/arm64` |
+| [vi-mongo_Linux_x86_64.tar.gz](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_x86_64.tar.gz) | 5.9 MiB | `native/linux/x64` |
+| [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
+| [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -76,4 +76,4 @@ Install metadata for vi-mongo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:04:38Z._
+_Snapshot: `data/card/261203.yml` · 2026-12-03T00:27:09Z._
