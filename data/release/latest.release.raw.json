@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 567,
       "digest": "sha256:25f9b24f4132f2bcf7fd9fc5a45bd0b8a83d408dbbf2694baea557e0cd47d8ca",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-02T08:40:47Z",
       "updated_at": "2026-12-02T08:40:47Z",
       "browser_download_url": "https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_checksum_sha256.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5907638,
       "digest": "sha256:cf739dbaebcd351cc8df761beaa466124772110c468ea82a00c798148ac29c7c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-02T08:40:46Z",
       "updated_at": "2026-12-02T08:40:47Z",
       "browser_download_url": "https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Darwin_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6138403,
       "digest": "sha256:865fadcbb60b3588a7ca096cad7ced87ee1f8af25ce103a5913161c38be8d684",
-      "download_count": 6,
+      "download_count": 14,
       "created_at": "2026-12-02T08:40:46Z",
       "updated_at": "2026-12-02T08:40:47Z",
       "browser_download_url": "https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_x86_64.tar.gz"
