@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 6138403,
       "digest": "sha256:865fadcbb60b3588a7ca096cad7ced87ee1f8af25ce103a5913161c38be8d684",
-      "download_count": 21,
+      "download_count": 24,
       "created_at": "2026-12-02T08:40:46Z",
       "updated_at": "2026-12-02T08:40:47Z",
       "browser_download_url": "https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Linux_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 6305661,
       "digest": "sha256:f6c4eaa1784f1aa7f726769935bb2a76ff5b458a53e3251b18ebb15b3bd52ee3",
-      "download_count": 22,
+      "download_count": 23,
       "created_at": "2026-12-02T08:40:46Z",
       "updated_at": "2026-12-02T08:40:47Z",
       "browser_download_url": "https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_x86_64.zip"
