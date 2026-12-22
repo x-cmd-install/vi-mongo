@@ -48,12 +48,12 @@ Total: **16,883** lines of code across **99** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 1 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-22 | 2 | 1 | 0 | 0 | 0 | 5 |
-| 90d | 2026-09-22 | 2 | 1 | 0 | 1 | 2 | 5 |
-| last180d | 2026-06-24 | 4 | 4 | 0 | 1 | 3 | 12 |
-| 360d | 2025-12-26 | 11 | 17 | 0 | 4 | 3 | 60 |
-| last720d | 2024-12-31 | 23 | 36 | 0 | 36 | 3 | 125 |
+| 30d | 2026-11-22 | 1 | 1 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-23 | 2 | 1 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-23 | 2 | 1 | 0 | 1 | 2 | 5 |
+| last180d | 2026-06-25 | 4 | 4 | 0 | 1 | 3 | 12 |
+| 360d | 2025-12-27 | 11 | 17 | 0 | 4 | 3 | 60 |
+| last720d | 2025-01-01 | 23 | 36 | 0 | 36 | 3 | 125 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for vi-mongo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:32:31Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:32:22Z._
