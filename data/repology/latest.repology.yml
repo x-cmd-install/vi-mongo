@@ -1,3 +1,25 @@
+- repo: nix_stable_25_05
+  srcname: vi-mongo
+  visiblename: vi-mongo
+  version: 0.1.26
+  origversion: null
+  status: outdated
+  summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
+  maintainers:
+    - genga898@gmail.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: vi-mongo
+  visiblename: vi-mongo
+  version: 0.1.30
+  origversion: null
+  status: outdated
+  summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
+  maintainers:
+    - genga898@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: vi-mongo
   binname: vi-mongo
@@ -20,28 +42,6 @@
   summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
   maintainers:
     - dominiquini@aur
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: vi-mongo
-  visiblename: vi-mongo
-  version: 0.1.26
-  origversion: null
-  status: outdated
-  summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
-  maintainers:
-    - genga898@gmail.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: vi-mongo
-  visiblename: vi-mongo
-  version: 0.1.30
-  origversion: null
-  status: outdated
-  summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
-  maintainers:
-    - genga898@gmail.com
   licenses:
     - Apache-2.0
 - repo: nix_stable_26_05
@@ -69,9 +69,9 @@
 - repo: nix_unstable
   srcname: vi-mongo
   visiblename: vi-mongo
-  version: 0.3.2
+  version: 0.3.3
   origversion: null
-  status: outdated
+  status: newest
   summary: MongoDB TUI manager designed to simplify data visualization and quick manipulation
   maintainers:
     - genga898@gmail.com
