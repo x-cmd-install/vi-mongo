@@ -48,12 +48,12 @@ x install vi-mongo
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-09-30 | 2 | 1 | 0 | 1 | 2 | 5 |
-| last180d | 2026-07-02 | 4 | 4 | 0 | 1 | 3 | 12 |
-| 360d | 2026-01-03 | 11 | 17 | 0 | 4 | 3 | 60 |
-| last720d | 2025-01-08 | 23 | 36 | 0 | 36 | 3 | 124 |
+| 30d | 2026-11-30 | 1 | 1 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 2 | 1 | 0 | 0 | 0 | 4 |
+| 90d | 2026-10-01 | 2 | 1 | 0 | 1 | 2 | 5 |
+| last180d | 2026-07-03 | 4 | 4 | 0 | 1 | 3 | 12 |
+| 360d | 2026-01-04 | 11 | 17 | 0 | 4 | 3 | 60 |
+| last720d | 2025-01-09 | 23 | 36 | 0 | 36 | 3 | 124 |
 
 ## Release 资产
 
@@ -67,6 +67,14 @@ x install vi-mongo
 | [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 | [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/vi-mongo) 上共有 **9** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**6** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Nix unstable | `0.3.3` | ✅ latest |
+
 ## 改进这些数据
 
 vi-mongo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `vi-mongo` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -76,4 +84,4 @@ vi-mongo 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:44:12Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:13:49Z._
