@@ -48,12 +48,12 @@ Total: **16,883** lines of code across **99** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 2 | 1 | 0 | 0 | 0 | 4 |
-| 90d | 2026-10-01 | 2 | 1 | 0 | 1 | 2 | 5 |
-| last180d | 2026-07-03 | 4 | 4 | 0 | 1 | 3 | 12 |
-| 360d | 2026-01-04 | 11 | 17 | 0 | 4 | 3 | 60 |
-| last720d | 2025-01-09 | 23 | 36 | 0 | 36 | 3 | 124 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 2 | 1 | 0 | 0 | 0 | 4 |
+| 90d | 2026-10-02 | 2 | 1 | 0 | 0 | 0 | 5 |
+| last180d | 2026-07-04 | 4 | 4 | 0 | 1 | 3 | 12 |
+| 360d | 2026-01-05 | 11 | 17 | 0 | 4 | 3 | 60 |
+| last720d | 2025-01-10 | 23 | 36 | 0 | 36 | 3 | 124 |
 
 ## Release assets
 
@@ -67,14 +67,6 @@ Total: **16,883** lines of code across **99** files in the top 5 languages.
 | [vi-mongo_Windows_arm64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_arm64.zip) | 5.4 MiB | `native/win/arm64` |
 | [vi-mongo_Windows_x86_64.zip](https://github.com/kopecmaciej/vi-mongo/releases/download/v0.3.3/vi-mongo_Windows_x86_64.zip) | 6.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/vi-mongo). **3** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.3.3` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for vi-mongo lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `vi-mongo` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +76,4 @@ Install metadata for vi-mongo lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:13:49Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:18:49Z._
